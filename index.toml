@@ -506,7 +506,7 @@ metafile = true
 
 [[files]]
 file = "mods/luckperms.pw.toml"
-hash = "31d65cffceedbde31615a5ff5db2b9a964b498a579529db3700654390e87d020"
+hash = "e4b61e3f9368282c6148ec54d1d637e62e09a1a0e33dc714c4a7e69c2088522d"
 metafile = true
 
 [[files]]
