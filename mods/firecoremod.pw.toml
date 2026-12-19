@@ -1,0 +1,13 @@
+name = "FireCoreLib"
+filename = "firecore-neoforge-26.12.3+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/r90ajF68/versions/4VDnw9dx/firecore-neoforge-26.12.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "829d9afb3ca21d6ebcafea60c568043a1715f6303fa48dba9ff6937816917f5993b2585030494a7aa5fb5f55a5e683ca0efda9d8fd83ac43a46ca3bc2514328a"
+
+[update]
+[update.modrinth]
+mod-id = "r90ajF68"
+version = "4VDnw9dx"

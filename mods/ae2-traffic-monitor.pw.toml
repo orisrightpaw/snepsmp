@@ -1,0 +1,13 @@
+name = "AE2 Traffic Monitor"
+filename = "ae2trafficmonitor-26.11.0-rc.4-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Eh4BMsHe/versions/NsGLbN9h/ae2trafficmonitor-26.11.0-rc.4-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "52598c86076c2cc0492c38d3eeee1c4ade57f90363625f9fb9ca47653f413ad44b376091a8e912698370f36d9f09d6d78c62fdce06e1aa279c23484e744a1f57"
+
+[update]
+[update.modrinth]
+mod-id = "Eh4BMsHe"
+version = "NsGLbN9h"
