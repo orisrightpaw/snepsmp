@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/emi.css"
+hash = "83c62e8e46d860131f6a6b7382cffc594acdad34ff2e7ff8bf2060787947a59b"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "223115b512f729b12c4605178f9c5d831ef9c697d168410b31a280442f440457"
 metafile = true
@@ -864,3 +868,103 @@ metafile = true
 file = "mods/ziplines-rezipped.pw.toml"
 hash = "6445b98e4e5bcffcef836353b164ed6c34062daafa6d04c59965067000851d1b"
 metafile = true
+
+[[files]]
+file = "needsofnature/Bunnibee_Female_Pack_v1.9.1.zip"
+hash = "375b73eb8c817dd24deeb7af12d6d633526054f7dccb798e6ed7ead01aedeea1"
+
+[[files]]
+file = "needsofnature/Bunnibee_Male_Pack_v1.9.1.zip"
+hash = "3c6a908a8279ee88095070094bd96248f9b22ce2b5943513ed70b22751e39363"
+
+[[files]]
+file = "needsofnature/Carrot Pack Player Animations (v1.0.8).zip"
+hash = "7bdee7b6808c064f4afef15916173352abbc856ec4b857ff056ec72f50913007"
+
+[[files]]
+file = "needsofnature/ChristmasPuffins_Player_Animations_v1.4.4.zip"
+hash = "5198bc6cbfee830154d5e32d42be69e7ea9e736da57ed63f42c9e64456331ddf"
+
+[[files]]
+file = "needsofnature/Courins_Yanky_Animations_1.3.1.zip"
+hash = "63b17b990e05cbb144634149c07f5b34afb634197f92ec54dd8d0d4d4b8e9ffc"
+
+[[files]]
+file = "needsofnature/Koriscene_NoN_Solo_Player_Pack_v1.2.1.2.zip"
+hash = "6eea8214ec6bc309c20ef3049993aeaf38222526198f1a357791bf2ecbfbc9e0"
+
+[[files]]
+file = "needsofnature/MareNeeds.zip"
+hash = "fe58496ada59c128600e174f93b2dd2ccec9b14709bb8781aeffba1437b75e7d"
+
+[[files]]
+file = "needsofnature/NoN_Melys_Extra_Animation_Pack_1.0.2.zip"
+hash = "bfdb28d74a28695ea7bd8e1b1a291337abc11003458197289aee6067476b2361"
+
+[[files]]
+file = "needsofnature/NoNiKy_1.0.7.zip"
+hash = "c774c59755f83ab2e0d8631a64a2b8caf115acde3393ea292b8c1af87df644ef"
+
+[[files]]
+file = "needsofnature/ParmesanPack Remake v1.1.1.zip"
+hash = "293cc6bc46940286dbfcc88333b97e2c835c0a0d4875faa63d998d92872d0aca"
+
+[[files]]
+file = "needsofnature/SadRytmid_sad_pack_v0.3.zip"
+hash = "b6aede431f53f250c2ca42640eb3ebcaf642814ae3e22e48fcb6e7d86ea36b8f"
+
+[[files]]
+file = "needsofnature/Vanti's_NoN_pack_v1.0.2a.zip"
+hash = "6abb879533076e70d3275b94f005042f1ef959e305386af403d5dade609a07e1"
+
+[[files]]
+file = "needsofnature/Vobbl_Cobblemon_Pack_v1.2.2.zip"
+hash = "e753b7d4981dc0e8abbbf0bd077dd6a47b03576abcacbfe8984a015079df5086"
+
+[[files]]
+file = "needsofnature/VultofVital_Fenced_Pack_v1.0.zip"
+hash = "2b255587780e967d2bfac15101057af319870fda9202d6047b96f79b802a3ca8"
+
+[[files]]
+file = "needsofnature/VultofVital_WolfBottoms_Pack_v1.3.zip"
+hash = "410506cabfa4f57c2dcb2beff25cb13828665180b74a81183ffb8c0f58f368d7"
+
+[[files]]
+file = "needsofnature/amateurish_pack1.0.3idkman.zip"
+hash = "38f28864494ac31b09cb6c93e808414613a1c0657302b0eb5525478e5a318230"
+
+[[files]]
+file = "needsofnature/eevee_anims.zip"
+hash = "791a1e54f244cb0e6865fb0704542bfa2bc53b8dd00322087d7d60aecc2498c1"
+
+[[files]]
+file = "needsofnature/faraday_pokemons_packv0.3.4.1.zip"
+hash = "8b3366b0dbc16e79337f13f18689c285134cf45bb1d4bba1fbeac375847683e6"
+
+[[files]]
+file = "needsofnature/juicedust_mlm_animation_pack_v1.2.2.zip"
+hash = "72b9dd209cf9b8340e953ead0c404de10a08af743811806adf8744371ece4491"
+
+[[files]]
+file = "needsofnature/kaceyk_fox_v0.0.1.zip"
+hash = "85fcf295aed844411417e26ef76676fe12b05640d5bfa3565eebde98dc220d8b"
+
+[[files]]
+file = "needsofnature/kaceyk_player_x_animal_v0.0.2.zip"
+hash = "088fb5f6a9fc6e7e1b90594c7a91b3d4ef0b6560dd734162e0f88e037eb2af64"
+
+[[files]]
+file = "needsofnature/kaceyk_wolf_v0.2.6.zip"
+hash = "645676c209cc0f890105bdf08d90b0ce67373a4a8fcfd93afe34feea554c5c98"
+
+[[files]]
+file = "needsofnature/lewies_cobblemon_starter_pack_v0.2.zip"
+hash = "04c6a3c67ed3546a04f8a035508229ed100347665a49b0c1dcaa0702343eb29d"
+
+[[files]]
+file = "needsofnature/needs_of_nature_default_packv1.6.3.zip"
+hash = "1ecaca5ef9e26e05cba5aed0af64d673a1fc9c2faf548d6b418e126b485d5707"
+
+[[files]]
+file = "needsofnature/permadius_pack.zip"
+hash = "361cba63aab3f73213f74898ee5b2b2e5845f8905c4da1684e1ee40dc3c236fa"
