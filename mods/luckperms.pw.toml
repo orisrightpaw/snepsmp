@@ -1,6 +1,6 @@
 name = "luckperms"
 filename = "LuckPerms-NeoForge-5.5.96.jar"
-side = "both"
+side = "server"
 
 [download]
 url = "https://download.luckperms.net/1683/neoforge/loader/LuckPerms-NeoForge-5.5.96.jar"
