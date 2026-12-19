@@ -1,0 +1,8 @@
+name = "needsofnature"
+filename = "needsofnature-1.6.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://storage.sneppard.industries/needsofnature-1.6.3+1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "b393ac9590a48bdc812a6b95f34feda4933ab6e257fb16ec2bba53a653b5821e"

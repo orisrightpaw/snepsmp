@@ -715,6 +715,11 @@ hash = "efab3be38b916b3664c54edfe3d625bf2bf0834c7a13865a31463e85d71f4b1b"
 metafile = true
 
 [[files]]
+file = "mods/needsofnature.pw.toml"
+hash = "1eac09085329200c45290302e032ad0fff7c97ddacc20941064cd3f062705cc9"
+metafile = true
+
+[[files]]
 file = "mods/neovelocity.pw.toml"
 hash = "701c3f61feb03b71471f951249996e61f1c75e7951825e61f039030bd05771b8"
 metafile = true
