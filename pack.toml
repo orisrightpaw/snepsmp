@@ -1,12 +1,12 @@
 name = "snepSMP"
 author = "snep"
-version = "3.0.2"
+version = "3.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "377fd58818c011f57a727d6d99ae25aaea5ede3872eb59ae5dc4dd4e3e50fbf4"
+hash = "c9c1740bb3cdf58f4ebcb41ea5c4063e3a351736aa7679b1cc06063eb995b29e"
 
 [versions]
 minecraft = "1.21.1"
