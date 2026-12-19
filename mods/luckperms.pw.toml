@@ -1,8 +1,14 @@
-name = "luckperms"
-filename = "LuckPerms-NeoForge-5.5.96.jar"
-side = "server"
+name = "LuckPerms"
+filename = "LuckPerms-NeoForge-5.4.150.jar"
+side = "both"
+pin = true
 
 [download]
-url = "https://download.luckperms.net/1683/neoforge/loader/LuckPerms-NeoForge-5.5.96.jar"
-hash-format = "sha256"
-hash = "fec767634de0953d47a27393dc741e9eee370acc0f13bd8ae16874fed2ffcf85"
+url = "https://cdn.modrinth.com/data/Vebnzrzj/versions/dKAPoPGd/LuckPerms-NeoForge-5.4.150.jar"
+hash-format = "sha512"
+hash = "26de0e74d87b91acf3b71050ed1880a50ffd1809b3a1309a2e24bee5413193f27a5056e13b69d8f39085e28711244c02bc5fc329be13174abb520008a0ca9682"
+
+[update]
+[update.modrinth]
+mod-id = "Vebnzrzj"
+version = "dKAPoPGd"
