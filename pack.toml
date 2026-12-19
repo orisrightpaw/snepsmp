@@ -1,0 +1,13 @@
+name = "snepSMP"
+author = "snep"
+version = "3.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ad30da49b8d7dddb487382916335e6c5c30518d4e657967cbda007b50e0eeffa"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
