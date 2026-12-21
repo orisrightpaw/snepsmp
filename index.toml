@@ -330,6 +330,11 @@ hash = "ca83ef217ab6efb3609b231b37f41c14f432feb7bd664e49da83dff296ba0c19"
 metafile = true
 
 [[files]]
+file = "mods/enderscape.pw.toml"
+hash = "dee101b4695257c023df362ae0e99f9ed7ca0f43bf943016f398e301b1678be4"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "a2102d055abf9d16de0aac321ff9aada39c76d91007c846552aca16f6c3d05c0"
 metafile = true
@@ -487,6 +492,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "052f7557de9ed75f093304c3798ff333f6b4af9fb6811740f9f3ca80394c6b24"
+metafile = true
+
+[[files]]
+file = "mods/isleweaver.pw.toml"
+hash = "15d2c7e53a83da104acaba60b80a6d00355700e084d9bd5c8c8375573b26be21"
 metafile = true
 
 [[files]]
@@ -720,6 +730,11 @@ hash = "b42d5025e0e69bf4f4acfb05f2b38bcf0056cd46ce8e2dda8daed348a1a97e06"
 metafile = true
 
 [[files]]
+file = "mods/nullscape.pw.toml"
+hash = "dcfbfa39abeaba554c2c5323f9b9a3ec58dfc386aca2d237f73948abdbdc7125"
+metafile = true
+
+[[files]]
 file = "mods/oh-the-biomes-weve-gone.pw.toml"
 hash = "e4e60e3856e7538c5448b2764a20d497666ca1f67110510825d6ae660f7bbed8"
 metafile = true
@@ -895,6 +910,11 @@ hash = "da7ee99189ad35aac094919fe33cac647d98533b23c228f10d4811f08989e2b8"
 metafile = true
 
 [[files]]
+file = "mods/the-beyond.pw.toml"
+hash = "75e9f36f23f4c82685c030ff3e66bc22cb8afcfcb0e07ca01fe8929836c9aa4f"
+metafile = true
+
+[[files]]
 file = "mods/trash-cans.pw.toml"
 hash = "e8e63e7751b77415f440ab66fe86cee8cf5fff296bdff9845c464efe9e7cf25b"
 metafile = true
@@ -902,6 +922,11 @@ metafile = true
 [[files]]
 file = "mods/treeliable.pw.toml"
 hash = "0597159757a8b2d6758c4a3a305d507baba0f548b0e92d066f2054a324e26517"
+metafile = true
+
+[[files]]
+file = "mods/trimmed.pw.toml"
+hash = "28db7535fae8c33b5547fefefdd88ead89c7edd7c1f330a5f370dca76e6706c9"
 metafile = true
 
 [[files]]
