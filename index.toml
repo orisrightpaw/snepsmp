@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/bcc-common.toml"
+hash = "298e29d9a80fb073e88aeb67b73ef0bf2247de8b74c77802d9be1d75c65be157"
+
+[[files]]
 file = "config/emi.css"
 hash = "83c62e8e46d860131f6a6b7382cffc594acdad34ff2e7ff8bf2060787947a59b"
 
